@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://ramesh965801.github.io/eduilluminate",
+  "homepage": "https://ramesh965801.github.io/vanguradtelematrics-project",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
